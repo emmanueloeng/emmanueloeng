@@ -32,10 +32,10 @@ A spatiotemporal deep learning system (X3D backbone + a custom-trained STEAD cla
 🔗 [View Repository](https://github.com/emmanueloeng/Sentinel-Real-Time-Violence-Threat-Detection-for-Public-Spaces)
 
 
-###🤖 AI Customer Care Assistant
+### 🤖 AI Customer Care Assistant
 An AI-powered customer support system designed to understand company information and provide automated customer assistance.
 
-###🚗 Roadsure – Dashboard-Mounted Road Safety Device
+### 🚗 Roadsure – Dashboard-Mounted Road Safety Device
 An AI-and-sensor-driven dashboard device that detects attacks, accidents, and road emergencies by recognizing distress sounds (cries for help, screams) and monitoring collision impact, vehicle tilt, and cabin temperature — auto-alerting emergency contacts with location data. https://x.com/Vireontech/status/1974363044806578416
 
 ### Programming Languages
