@@ -19,19 +19,24 @@ I'm an embedded systems developer passionate about building intelligent electron
 
 ## Projects
 
-### 🌉 Smart Bridge Monitoring System
-An intelligent bridge monitoring system that measures water levels, vehicle weight, and flood conditions while providing early warning alerts.
+### 🛡️ TITAN – Autonomous Home Security Robot
+An AI-powered autonomous security robot that detects wake words, monitors live video for anomalous activity, and generates real-time security alerts — running fully on-device on a Raspberry Pi 5, with ESP32-driven self-balancing mobility.
+🔗 [View Repository](https://github.com/emmanueloeng/titan-security-robot)
 
-### 🤖 AI Customer Care Assistant
+### 👁️ Argus – Driver & Operator Attention Monitoring System
+A real-time computer vision system that tracks head pose, gaze, and eye state to keep drivers and machine operators focused, while monitoring vehicle speed to prevent reckless driving — built with YOLO and MediaPipe on a Raspberry Pi, with ESP32 + SIM module alerting.
+🔗 [View Repository](https://github.com/emmanueloeng/Argus-Driver-Operator-Attention-Monitoring-System)
+
+### 🚨 Sentinel – Real-Time Violence & Threat Detection for Public Spaces
+A spatiotemporal deep learning system (X3D backbone + a custom-trained STEAD classification head) that detects violent activity in public-space video feeds and alerts authorities in real time, trained on the UCF-Crime dataset.
+🔗 [View Repository](https://github.com/emmanueloeng/Sentinel-Real-Time-Violence-Threat-Detection-for-Public-Spaces)
+
+
+###🤖 AI Customer Care Assistant
 An AI-powered customer support system designed to understand company information and provide automated customer assistance.
 
-### 🚨 Road Emergency Alert System
-An emergency device that sends location information and alerts during accidents, attacks, or vehicle breakdowns.
-
-### 🛡️ TITAN – Home and Office Security System
-An AI-powered security system combining computer vision, surveillance, and intelligent threat detection for homes and offices.
-
-## Technical Skills
+###🚗 Roadsure – Dashboard-Mounted Road Safety Device
+An AI-and-sensor-driven dashboard device that detects attacks, accidents, and road emergencies by recognizing distress sounds (cries for help, screams) and monitoring collision impact, vehicle tilt, and cabin temperature — auto-alerting emergency contacts with location data. https://x.com/Vireontech/status/1974363044806578416
 
 ### Programming Languages
 - C/C++
